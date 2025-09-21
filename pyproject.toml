@@ -1,0 +1,23 @@
+[project]
+name = "scale-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "numpy>=2.3.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "matplotlib>=3.9.2",
+    "seaborn>=0.13.2",
+    "scipy>=1.14.1",
+    "ipynb>=0.5.1",
+    "scikit-learn>=1.7.2",
+    "pingouin>=0.5.5",
+    "statannotations>=0.7.2",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
+default = true
